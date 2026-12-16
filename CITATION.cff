@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use CareDemand-Synth, please cite it as below."
+title: "CareDemand-Synth: A Synthetic Multi-Channel Demand Benchmark for Healthcare Laboratory Contact Centers"
+version: "1.1"
+date-released: 2026-12-16
+authors:
+  - family-names: Rajala
+    given-names: Srinivasulu
+    orcid: "https://orcid.org/0009-0000-8927-9340"
+    email: srinivasulu.rajala@ieee.org
+license: MIT
