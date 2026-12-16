@@ -53,7 +53,7 @@ This regenerates the five replicates and runs all models, saving predictions to 
 
 If you use LabCC-Synth, please cite the paper above and this dataset:
 
-> Rajala, S. (2026). LabCC-Synth: A Synthetic Multi-Channel Demand Benchmark for Healthcare Laboratory Contact Centers (v1.0) [Data set and code]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Rajala, S. (2026). LabCC-Synth: A Synthetic Multi-Channel Demand Benchmark for Healthcare Laboratory Contact Centers (v1.0) [Data set and code]. Zenodo. https://doi.org/10.5281/zenodo.25270048
 
 ## Contact
 
