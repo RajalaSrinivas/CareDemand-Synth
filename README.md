@@ -53,7 +53,7 @@ This regenerates the five replicates and runs all models, saving predictions to 
 
 If you use CareDemand-Synth, please cite the paper above and this dataset:
 
-> Rajala, S. (2026). CareDemand-Synth: A Synthetic Multi-Channel Demand Benchmark for Healthcare Laboratory Contact Centers (v1.1) [Data set and code]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX (DOI of v1.1, to be updated)
+> Rajala, S. (2026). CareDemand-Synth: A Synthetic Multi-Channel Demand Benchmark for Healthcare Laboratory Contact Centers (v1.1) [Data set and code]. Zenodo. https://doi.org/10.5281/zenodo.25270893 (DOI of v1.1, to be updated)
 
 ## Contact
 
